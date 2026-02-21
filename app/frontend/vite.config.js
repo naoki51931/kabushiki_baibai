@@ -1,0 +1,15 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    proxy: {
+      '/api': 'http://nginx',
+      '/ws': {
+        target: 'ws://nginx',
+        ws: true
+      }
+    }
+  }
+})

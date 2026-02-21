@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <global>
+    <api_ip>0.0.0.0</api_ip>
+    <api_port>11111</api_port>
+    <rsa_private_key></rsa_private_key>
+    <log_level>INFO</log_level>
+    <push_keep_alive_interval>10</push_keep_alive_interval>
+  </global>
+</config>
